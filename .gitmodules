@@ -1,0 +1,9 @@
+[submodule "modules/musicctl"]
+	path = modules/musicctl
+	url = https://github.com/AjayyXD/musicctl.git
+[submodule "modules/screenctl"]
+	path = modules/screenctl
+	url = https://github.com/AjayyXD/screenctl.git
+[submodule "client"]
+	path = client
+	url = https://github.com/AjayyXD/Ayni-client.git
