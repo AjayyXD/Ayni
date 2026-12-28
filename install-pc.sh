@@ -10,4 +10,4 @@ host=$(tailscale status --self --json | jq -r '.Self.DNSName' | sed 's/\.$//')
 echo "On your phone, use:"
 echo "  host=$host"
 echo "  user=$USER"
-echo "  port=22"
+echo "  port=$(sudo sshd -T | awk '/^port /{print $2; exit}')"
