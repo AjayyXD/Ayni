@@ -8,7 +8,7 @@ read -rp "PC hostname: " host
 read -rp "PC username: " user
 
 mkdir -p ~/.config/ayni
-printf 'host=%s\nuser=%s\nport=22\n' "$host" "$user" > ~/.config/ayni/config
+printf 'host=%s\nuser=%s\nport=2222\n' "$host" "$user" > ~/.config/ayni/config
 
 [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519
 ssh-copy-id "$user@$host"
